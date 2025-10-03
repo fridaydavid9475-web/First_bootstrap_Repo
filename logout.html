@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logging Out...</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+    <script src="node_modules/@popperjs/core/dist/umd/popper.js"></script>
+  <script>
+    // This runs as soon as the page loads
+    window.onload = function() {
+      // Clear session or local storage (if you store tokens there)
+      sessionStorage.clear();
+      localStorage.clear();
+
+      // Redirect to sign-in page after 1 second
+      setTimeout(() => {
+        window.location.href = "signin.html";
+      }, 1000);
+    };
+  </script>
+</head>
+<body class="d-flex justify-content-center align-items-center vh-100 bg-light">
+  <div class="text-center">
+    <div class="spinner-border text-primary mb-3" role="status"></div>
+    <h5 class="text-dark">Logging you out...</h5>
+  </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Transaction</title>
+     <link rel="shortcut icon" href="kanchanara-rhm7H8X5J98-unsplash.jpg">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+    <script src="node_modules/@popperjs/core/dist/umd/popper.js"></script>
+</head>
+<body class="bg-dark text-white">
+
+  <div class="container py-5 text-center">
+    <h1 class="text-danger">Bank Transaction Submitted</h1>
+    <p class="lead">Your Bank transfer has been processed successfully.</p>
+  </div>
+ <div class="container py-5">
+    <h1 class="text-danger text-center mb-4">Bank Transaction</h1>
+
+    <form class="bg-light text-dark p-4 rounded shadow">
+      <div class="mb-3">
+        <label for="bankAccount" class="form-label">Bank Account Number</label>
+        <input type="text" class="form-control" id="bankAccount" value="1234567890" readonly>
+      </div>
+
+      <div class="mb-3">
+        <label for="bankToken" class="form-label">Transaction Token</label>
+        <input type="text" class="form-control" id="bankToken" placeholder="Enter your token">
+      </div>
+
+      <div class="mb-3">
+        <label for="bankAmount" class="form-label">Amount (₦)</label>
+        <input type="number" class="form-control" id="bankAmount" placeholder="Enter amount in ₦" required>
+      </div>
+
+      <button type="submit" class="btn btn-danger w-100">Submit Bank</button>
+    </form>
+
+    <div class="text-center mt-3">
+      <a href="index.html" class="btn btn-outline-light">Back to Home</a>
+    </div>
+  </div>
+
+</body>
+</html>

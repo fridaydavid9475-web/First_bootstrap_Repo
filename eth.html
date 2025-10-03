@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETH Transaction</title>
+    <link rel="shortcut icon" href="kanchanara-rhm7H8X5J98-unsplash.jpg">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+    <script src="node_modules/@popperjs/core/dist/umd/popper.js"></script>
+</head>
+<body class="bg-dark text-white">
+
+  <div class="container py-5 text-center">
+    <h1 class="text-primary">ETH Transaction Submitted</h1>
+    <p class="lead">Your Ethereum transaction has been processed successfully.</p>
+  </div>
+
+  <div class="container py-5">
+    <h1 class="text-primary text-center mb-4">ETH Transaction</h1>
+
+    <form class="bg-light text-dark p-4 rounded shadow">
+      <div class="mb-3">
+        <label for="ethWallet" class="form-label">ETH Wallet Address</label>
+        <input type="text" class="form-control" id="ethWallet" value="0xAbC12345Ef6789DeF12345AbC6789DeF12345Ef6" readonly>
+      </div>
+
+      <div class="mb-3">
+        <label for="ethToken" class="form-label">Transaction Token</label>
+        <input type="text" class="form-control" id="ethToken" placeholder="Enter your token">
+      </div>
+
+      <div class="mb-3">
+        <label for="ethAmount" class="form-label">Amount (ETH)</label>
+        <input type="number" class="form-control" id="ethAmount" placeholder="Enter ETH amount" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">Submit ETH</button>
+    </form>
+
+    <div class="text-center mt-3">
+      <a href="index.html" class="btn btn-outline-light">Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USDT Transaction</title>
+    <link rel="shortcut icon" href="kanchanara-rhm7H8X5J98-unsplash.jpg">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+    <script src="node_modules/@popperjs/core/dist/umd/popper.js"></script>
+</head>
+<body class="bg-dark text-white">
+
+  <div class="container py-5 text-center">
+    <h1 class="text-success">USDT Transaction Submitted</h1>
+    <p class="lead">Your Tether (USDT) transaction has been processed successfully.</p>
+  </div>
+ <div class="container py-5">
+    <h1 class="text-success text-center mb-4">USDT Transaction</h1>
+
+    <form class="bg-light text-dark p-4 rounded shadow">
+      <div class="mb-3">
+        <label for="usdtWallet" class="form-label">USDT Wallet Address</label>
+        <input type="text" class="form-control" id="usdtWallet" value="TXYZ1234USDTWalletAddress" readonly>
+      </div>
+
+      <div class="mb-3">
+        <label for="usdtToken" class="form-label">Transaction Token</label>
+        <input type="text" class="form-control" id="usdtToken" placeholder="Enter your token">
+      </div>
+
+      <div class="mb-3">
+        <label for="usdtAmount" class="form-label">Amount (USDT)</label>
+        <input type="number" class="form-control" id="usdtAmount" placeholder="Enter USDT amount" required>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100">Submit USDT</button>
+    </form>
+
+    <div class="text-center mt-3">
+      <a href="index.html" class="btn btn-outline-light">Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>

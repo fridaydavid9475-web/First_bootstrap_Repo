@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Settings</title>
+  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+  <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+  <script src="node_modules/@popperjs/core/dist/umd/popper.js"></script>
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a href="index.html" class="navbar-brand">Trans Account</a>
+    </div>
+  </nav>
+
+  <div class="container py-4">
+    <h3>Account Settings</h3>
+    <form class="card p-3">
+      <div class="mb-3">
+        <label class="form-label">Username</label>
+        <input type="text" class="form-control" value="john_doe">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Account Type</label>
+        <select class="form-select">
+          <option>Standard</option>
+          <option>Premium</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Notification Preferences</label>
+        <select class="form-select">
+          <option>Email</option>
+          <option>SMS</option>
+          <option>Push Notifications</option>
+        </select>
+      </div>
+      <button class="btn btn-primary">Update Account</button>
+    </form>
+  </div>
+  
+
+</body>
+</html>
